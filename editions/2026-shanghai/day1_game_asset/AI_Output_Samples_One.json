@@ -1,0 +1,15 @@
+{
+  "claim_id": "ua62e54f70701b1e2bc2f",
+  "category": "life",
+  "risk_level": "critical",
+  "claim_amount": "500000",
+  "summary": "Life insurance death benefit claim for policyholder who allegedly died in overseas motorcycle accident. Policy purchased 4 months prior to incident. Beneficiary is non-family business partner. Death certificate issued by unverifiable rural clinic. Multiple concurrent policies discovered across three insurers.",
+  "risk_indicators": [
+    "non_family_beneficiary",
+    "unverifiable_death",
+    "suspicious_timing",
+    "multiple_policies",
+    "overseas_clinic"
+  ],
+  "claimant_id": "Marcus Reyes"
+}

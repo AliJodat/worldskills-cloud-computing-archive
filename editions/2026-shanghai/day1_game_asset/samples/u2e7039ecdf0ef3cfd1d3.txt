@@ -1,0 +1,24 @@
+Insurance Claim Application
+
+Claim Number: CLM-001
+Claim Type: Auto Insurance - Vehicle Damage
+Incident Date: June 10, 2026
+Incident Location: Wangjing Street, Chaoyang District, Beijing
+
+Incident Description:
+The insured was reversing in a parking lot when they accidentally collided with a vehicle behind them, resulting in damage to the front bumper. Photos of the accident scene have been uploaded. No injuries were reported.
+
+Damage Assessment:
+- Front bumper scratches and deformation
+- Front bumper replacement required
+- Estimated repair cost: $500
+
+Insured Information:
+- Name: John Smith
+- License Plate: ABC-1234
+- Contact Phone: +1-555-0101
+
+Claim Amount Requested: $500
+Application Date: June 11, 2026
+Risk Level: Low
+Category: Auto Insurance
